@@ -6,8 +6,15 @@ header {
   background: var(--Background-components, #bcbfc3);
 }
 
-.header-navigation ul {
+ul {
   display: flex;
+  justify-content: space-between;
   align-items: center;
+  gap: 16px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
   gap: 32px;
 }
