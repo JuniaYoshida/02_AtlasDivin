@@ -1,4 +1,42 @@
 .dieu-du-jour {
+  margin-top: 64px;
   border-radius: 8px;
   border: 2px solid var(--Text-main, #515050);
+  width: 955px;
+  display: flex;
+  padding: 12px 16px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  align-self: stretch;
+}
+
+.dieu-du-jour span {
+  color: var(--Text-main, #515050);
+  font-family: "Caesar Dressing";
+  font-size: 16px;
+}
+
+.dieu-du-jour h3 {
+  color: var(--Text-main, #515050);
+  font-family: "Caesar Dressing";
+  font-size: 24px;
+}
+
+.dieu-du-jour a {
+  text-decoration-line: underline;
+}
+
+.link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 790px;
 }

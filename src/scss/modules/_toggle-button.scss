@@ -1,17 +1,17 @@
 .toggle-button {
   display: flex;
-  width: 48px;
   align-items: center;
   border-radius: 4px;
   border: 1px solid var(--Text-secondary, #000);
-  background: var(--Text-main, #515050);
 }
 
-button {
-  padding: 8px 12px;
+.toggle-button button {
+  padding: 8px 9px;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   gap: 10px;
+  background: var(--Text-main, #515050);
+  border: 1px solid transparent;
   text-decoration: none;
 }
