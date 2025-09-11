@@ -1,17 +1,4 @@
-.toggle-button {
-  display: flex;
-  width: 48px;
-  align-items: center;
-  border-radius: 4px;
-  border: 1px solid var(--Text-secondary, #000);
-  background: var(--Text-main, #515050);
-}
-
-button {
-  padding: 8px 12px;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  text-decoration: none;
+.dieu-du-jour {
+  border-radius: 8px;
+  border: 2px solid var(--Text-main, #515050);
 }
