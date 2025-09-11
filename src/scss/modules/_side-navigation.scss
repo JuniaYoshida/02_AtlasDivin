@@ -1,0 +1,14 @@
+.side-navigation button {
+  margin-top: 16px;
+  display: flex;
+  width: 289px;
+  gap: 114px;
+  padding: 12px 8px;
+  border-radius: 8px;
+  background: var(--Blue, #279ef8);
+}
+
+.side-navigation button p {
+  color: var(--Background, #fff);
+  font-family: "Caesar Dressing";
+}
