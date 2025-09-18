@@ -1,25 +1,33 @@
 .card {
+  width: 305px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
   border-radius: 8px;
   border: 2px solid var(--Blue, #279ef8);
   background: var(--Background, #fff);
+}
+
+.card img {
+  border-radius: 6 6 0 0px;
 }
 
 .card-content {
   display: flex;
   padding: 12px;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
   gap: 10px;
+}
+
+.card-content p {
+  font-size: 16px;
 }
 
 .card-groupe {
   display: flex;
-  justify-content: center;
-  align-items: center;
   gap: 12px;
+}
+
+.card-groupe p {
+  flex: 1 0 0;
+  font-size: 20px;
 }
