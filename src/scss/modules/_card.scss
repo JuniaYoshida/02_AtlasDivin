@@ -7,8 +7,33 @@
   background: var(--Background, #fff);
 }
 
-.card img {
+.card-image {
+  display: flex;
+  flex-direction: column;
+  width: 305px;
+  height: 216px;
+  padding: 12px 0;
+  gap: 10px;
+  background: url(/src/img/img_dieux/athena.jpg) lightgray 50% / cover no-repeat;
   border-radius: 6 6 0 0px;
+  width: 301px;
+}
+
+.card-image svg {
+  display: flex;
+  align-items: flex-end;
+}
+.card-name {
+  display: flex;
+  padding: 8px 12px;
+  align-items: flex-start;
+  width: 90px;
+  background: var(--Background, #fff);
+}
+.card-name h3 {
+  color: var(--Blue, #279ef8);
+  font-family: "Caesar Dressing";
+  font-size: 20px;
 }
 
 .card-content {
