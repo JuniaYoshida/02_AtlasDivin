@@ -8,6 +8,7 @@
 }
 
 .card-image {
+  position: relative;
   display: flex;
   flex-direction: column;
   width: 305px;
@@ -20,6 +21,9 @@
 }
 
 .card-image svg {
+  position: absolute;
+  top: 12;
+  right: 12;
   display: flex;
   align-items: flex-end;
 }
@@ -29,11 +33,11 @@
   align-items: flex-start;
   width: 90px;
   background: var(--Background, #fff);
+  position: absolute;
+  bottom: -1;
 }
 .card-name h3 {
   color: var(--Blue, #279ef8);
-  font-family: "Caesar Dressing";
-  font-size: 20px;
 }
 
 .card-content {
